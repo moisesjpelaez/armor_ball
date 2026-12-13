@@ -1,7 +1,7 @@
 # Armor Ball
 A small roller ball game example working with [Blender](https://www.blender.org/) 5.2 and [Armory](https://armory3d.org/legacy/) 2026.12 (legacy).
 
-Featuring:
+Containing:
 - Gameplay with basic physics interactions
 - Coin collectables
 - Scene transitions
