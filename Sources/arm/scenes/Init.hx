@@ -39,8 +39,8 @@ class Init extends iron.Trait {
             #end
                 Aura.loadAssets(loadConfig, function() {
                     notifyOnInit(init);
-                }, function () {
-                    trace("Could not load audio...");
+                }, function (assetName: String, error: Null<kha.AssetError>) {
+                    trace("Could not load audio: " + assetName + " error: " + Std.string(error));
                 }, function (current: Int, total: Int, name: String) {
                     trace(name + " loading: " + Std.string(current) + "/" + Std.string(total) + " loaded.");
                 });
