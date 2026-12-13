@@ -1,5 +1,5 @@
 # Armor Ball
-A small roller ball game example made with [Blender](https://www.blender.org/) 4.5 and [Armory3D](https://armory3d.org/engine/) 2026.02.
+A small roller ball game example working with [Blender](https://www.blender.org/) 5.2 and [Armory3D](https://armory3d.org/engine/) 2026.12.
 
 Featuring:
 - Gameplay with basic physics interactions
